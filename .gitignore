@@ -1,0 +1,7 @@
+node_modules
+reports
+.vscode/settings.json
+resources/app
+resources/baseline
+logs
+AiBot
